@@ -1,0 +1,109 @@
+.div--hard_skils {
+  width: 100%;
+  padding: 0px 0px 0px 20px
+}
+/* Головний заголовок секції */
+.h2--hard_skils {
+  color: #ffffff;
+  font-size: 2.5rem; /* Великий жирний заголовок */
+  font-weight: 700;
+  margin-bottom: 30px;
+  font-family: 'Inter', sans-serif;
+  text-align: center;
+}
+
+/* Загальний великий блок для всіх навичок */
+.div--box_skills_hard {
+  max-width: 600px; /* Обмежуємо ширину, щоб смужки не розтягувалися на весь екран */
+  font-family: 'Inter', sans-serif;
+}
+
+/* Окремий контейнер для одного скіла (текст + смужка) */
+.div--odun_box {
+  margin-bottom: 24px; /* Робимо відступи між навичками */
+}
+
+/* Текст із назвою технології та відсотками */
+.par--procentu_hard {
+  display: flex;
+  justify-content: space-between; /* Розганяє назву вліво, а відсотки вправо */
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-top: 0;
+  margin-bottom: 12px; /* Відступ від тексту до лінії */
+}
+
+/* Сіра лінія-підкладка (трек смужки) */
+.div--box_procentu {
+  background-color: #232936; /* Темно-сірий колір фону */
+  height: 12px; /* Товщина смужки */
+  border-radius: 6px; /* Закруглені краї */
+  width: 100%;
+  overflow: hidden; /* Щоб внутрішня лінія не вилазила за закруглені кути */
+}
+
+/* Спільні стилі для бірюзової лінії, яка заповнює прогрес */
+.div--sami_procentu {
+  background-color: #00b4d8; /* Фірмовий бірюзовий колір */
+  height: 100%;
+  border-radius: 6px;
+}
+
+/* Перший блок (HTML5) — 95% */
+.div--odun_box:nth-child(1) .div--sami_procentu {
+  width: 95%;
+}
+
+/* Другий блок (CSS3) — 95% */
+.div--odun_box:nth-child(2) .div--sami_procentu {
+  width: 95%;
+}
+
+/* Третій блок (JS) — 0.1% (майже порожній) */
+.div--odun_box:nth-child(3) .div--sami_procentu {
+  width: 0.1%;
+}
+
+/* Четвертий блок (FIGMA) — 50% */
+.div--odun_box:nth-child(4) .div--sami_procentu {
+  width: 50%;
+}
+.div--soft_skils > * {
+  margin: 0 auto;
+  text-align: center;
+  margin-bottom: 20px;
+}
+/* Заголовок "My Soft Skils" */
+.h2--soft_skils {
+  color: #ffffff;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Контейнер-обгортка — перетворюємо на Флекс */
+.div--box_skills_soft {
+  display: flex;
+  flex-wrap: wrap; /* Дозволяє елементам переноситися на 2-й рядок */
+  justify-content: space-between; /* Розсуває лівий і правий стовпчики по боках */
+  row-gap: 40px; /* Сучасний відступ між рядками у флексах */
+  max-width: 600px; /* Контролюємо ширину всієї секції */
+}
+
+/* Кожне слово-навичка */
+.par--soft_par {
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 500;
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  
+  /* Робимо так, щоб слово займало трішки менше половини (наприклад, 45%) */
+  /* Це гарантує, що в один рядок поміститься строго два елементи */
+  flex: 0 0 45%; 
+  
+  /* Щоб підкреслення було чітко по довжині слова, а не на всі 45% */
+  width: max-content; 
+}

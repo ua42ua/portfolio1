@@ -1,0 +1,14 @@
+/* base/reset.css */
+
+
+/* 1. Вирівнюємо стилі між браузерами */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css');
+
+
+/* 2. Технічне скидання через універсальний селектор */
+*, *::before, *::after {
+  box-sizing: border-box;  /* розміри включають padding і border */
+  margin: 0;
+  padding: 0;
+}
+

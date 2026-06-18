@@ -1,0 +1,82 @@
+/* Базове скидання та шрифт */
+* {
+  font-family: 'Poppins', sans-serif; /* Або будь-який схожий беззасічковий шрифт */
+}
+
+
+
+/* Контейнер всієї картки */
+.contact-card {
+  background-color: #1c204d; /* Темно-синій фон форми */
+  padding: 40px 30px;
+  border-radius: 24px;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  margin: 0 auto;
+  margin-bottom: 90px;
+}
+
+/* Заголовок */
+.form-title {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+/* Групування елементів */
+.form__group {
+  margin-bottom: 16px;
+}
+
+/* Спільні стилі для інпутів та текстової області */
+.form__input, 
+.form__textarea {
+  width: 100%;
+  background-color: #4a517a; /* Напівпрозорий світліший фон полів */
+  border: none;
+  border-radius: 12px;
+  padding: 14px 20px;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+  transition: background-color 0.3s ease;
+}
+
+/* Стиль для плейсхолдерів (тексту всередині) */
+.form__input::placeholder, 
+.form__textarea::placeholder {
+  color: #b0b5d0;
+}
+
+/* Ефект при фокусі на полі */
+.form__input:focus, 
+.form__textarea:focus {
+  background-color: #555c8a;
+}
+
+/* Заборона зміни розміру текстового поля вручну */
+.form__textarea {
+  resize: none;
+}
+
+/* Градієнтна кнопка */
+.form__btn {
+  width: 100%;
+  background: linear-gradient(90deg, #2be2cc 0%, #2063ce 100%);
+  border: none;
+  border-radius: 12px;
+  padding: 14px;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: opacity 0.3s ease;
+}
+
+/* Ефект наведення на кнопку */
+.form__btn:hover {
+  opacity: 0.9;
+}

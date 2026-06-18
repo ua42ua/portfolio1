@@ -1,0 +1,154 @@
+/* Основной контейнер секции */
+.hero {
+  background-color: rgba(6, 5, 50, 1);
+}
+.headline {
+  margin-bottom: 40px;
+  margin-left: 20px;
+}
+.about_me {
+  max-width: 1100px;
+  margin: 80px auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+  color: linear-gradient(to bottom, #00FF5E 15%, #0d0179b9 78%);
+}
+
+/* Очистка потока, чтобы контейнер не сжимался из-за обтекания */
+.about_me::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Заголовок H2 */
+.h2_about {
+  font-family: 'Inter', sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+/* Стилизация абзацев текста */
+.par--about {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #A0AEC0; /* Светло-серый цвет для читабельности */
+  margin-bottom: 16px;
+  max-width: 60%; /* Ограничиваем ширину текста, чтобы справа было место для фото */
+  float: left; /* Текст прижимается к левому краю */
+  clear: left; /* Каждый новый абзац начинается с новой строки слева */
+}
+
+/* Контейнер для изображения */
+.image-box {
+  width: 35%; /* Задаем относительную ширину */
+  max-width: 350px;
+}
+
+/* Стили для самого фото */
+.image-box  {
+  height: auto;
+  display: block;
+  background: linear-gradient(45deg, #1100ff8f, #00ff73);
+    border-radius: 1000000000000000000000000000000000000000000000000000000000000px;
+    width: 150px;
+    
+  padding: 25.2px 44.685px 44.685px;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+  .par--about {
+    max-width: 100%;
+    float: none;
+    text-align: center;
+  }
+  
+  .image-box {
+    float: none;
+    width: 280px;
+    margin: 30px auto 0 auto; /* Центрируем фото снизу текста */
+    }
+  }
+  
+  .h2_about {
+    text-align: center;
+  }
+}
+.h2_about {
+     /* 1. Задаємо сам градієнт як фон */
+  background: linear-gradient(45deg, #1100ff8f, #00ff73);
+  
+  /* 2. Обрізаємо фон чітко по формі літер */
+  -webkit-background-clip: text;
+  background-clip: text;
+  
+  /* 3. Робимо оригінальний колір букв прозорим */
+  -webkit-text-fill-color: transparent; 
+  color: transparent; 
+}
+.one {
+  font-weight: 800;
+}
+.hire_me--button {
+  background: #808080;
+  padding: 10px 10px 10px 10px;
+  border-radius: 1000px;
+}
+.download_cv--button {
+  padding: 10px 10px 10px 10px;
+  border-radius: 1000px;
+  background: linear-gradient(45deg, #1100ff8f, #00ff73);
+  margin-bottom: 40px;
+}
+.me-image {
+  width: 30%;
+    height: auto;
+  display: block;
+  border-radius: 16px; /* Закругление углов */
+
+}
+.image-box {
+  /* Задаємо розміри круга (можеш змінити під свій дизайн) */
+  width: 250px;
+  height: 250px;
+  
+  /* Перетворюємо квадратний блок на ідеальне коло */
+  border-radius: 50%;
+  
+  /* Робимо бірюзово-синій градієнт як у Apple */
+  background: linear-gradient(135deg, #05eccd 0%, #0072ff 100%);
+  
+  /* Концентруємо картинку по центру й притискаємо до низу */
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  
+  /* Ховаємо все, що вилазить за межі круглого фону */
+  overflow: hidden;
+}
+
+.me-image {
+  /* Керуємо масштабом чоловічка всередині кола */
+  width: 85%;
+  height: auto;
+  
+  /* Запобігаємо деформації картинки */
+  object-fit: contain;
+  
+  /* Якщо знизу під ноутбуком видно тонку лінію фону, */
+  /* цей відступ опустить картинку на 2px нижче і приховає її */
+  margin-bottom: -2px; 
+}
+.button--header_conteiner > * {
+  margin-left: 20px;
+}
+@media screen and (min-width: 743) {
+    .headline {
+      text-align: center;
+      margin: 0 auto;
+    }
+}

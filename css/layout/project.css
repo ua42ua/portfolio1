@@ -1,0 +1,206 @@
+.h2_works {
+	color: white;
+	font-weight: 1000;
+  /* 1. Робимо текст прозорим, щоб крізь нього було видно фон */
+  color: transparent;
+  
+  /* 2. Задаємо сам градієнт (можеш змінити кольори під свій дизайн) */
+  background: linear-gradient(135deg, #0066FF 0%, #00FFA3 100%);
+  
+  /* 3. Магія: обрізаємо фон суворо по формі літер */
+  -webkit-background-clip: text;
+  background-clip: text;
+  
+  /* Додатково: робить відображення в деяких браузерах стабільнішим */
+  display: inline-block; 
+  font-size: 2rem;
+  text-align: center;
+  margin: 0 auto ;
+
+  width: 100%;
+}
+.usi-robotu {
+	display: none;
+	margin: 0 auto ;
+	text-align: center;
+	margin: 0 0 20px 0;
+}
+@media (min-width: 1279px) {
+	.usi-robotu {
+		display: block;
+		margin: 0 auto;
+		margin-bottom:40px;
+	}
+}
+.imagage {
+	width: 300px;
+	border-color: #ffffff;
+	border-width: 2px;
+	border-style: solid;
+	border-radius: 20px;
+	margin-bottom: 20px;
+  display: block;
+}
+.a52 {
+	font-size: 40px;
+	margin-left: 20px;
+}
+/* Головний контейнер проєкту */
+.second_work--box {
+  /* Якщо твій загальний фон сайту ще не темний, розкоментуй рядок нижче: */
+  /* background-color: #1a1e29; */
+  font-family: 'Inter', sans-serif;
+  margin-bottom: 40px; /* Відступ знизу від усього блоку */
+}
+
+/* Маленький надзаголовок "Featured Project" */
+.h4--second_work {
+  color: #00b4d8; /* Блакитний акцентний колір */
+  font-size: 0.875rem; /* ~14px */
+  font-weight: 600;
+  letter-spacing: 0.05em; /* Розрядка літер */
+  margin-top: 0;
+  margin-bottom: 8px; /* Відступ до назви проєкту */
+  margin-left:20px;
+}
+
+/* Великий заголовок "Example Project" */
+.h3--second_work {
+  color: #e2e8f0; /* Світло-сірий колір літер */
+  font-size: 2rem; /* ~32px */
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 20px; /* Відступ до картки з описом */
+  margin-left:20px;
+}
+
+/* Картка з описом проєкту (твоя плашка) */
+.par--text_2_work {
+  background-color: #232936; /* Світліший сіро-синій тон */
+  border-radius: 12px; /* Закруглені кути */
+  padding: 24px; /* Внутрішні відступи для простору */
+  
+  color: #bfaecf; /* Лавандово-сірий колір тексту */
+  font-size: 1rem; /* ~16px */
+  line-height: 1.6; /* Комфортний міжрядковий інтервал */
+  
+  /* Ефект скляного напівпрозорого фону (за бажанням) */
+  background: rgba(35, 41, 54, 0.75);
+  backdrop-filter: blur(8px);
+  
+  /* М'яка тінь для об'єму */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); 
+  width: 80%;
+  margin: 0 auto;
+}
+/* Головний контейнер проєкту */
+.first_work--box {
+  /* Якщо твій загальний фон сайту ще не темний, розкоментуй рядок нижче: */
+  /* background-color: #1a1e29; */
+  font-family: 'Inter', sans-serif;
+  margin-bottom: 40px; /* Відступ знизу від усього блоку */
+}
+
+/* Маленький надзаголовок "Featured Project" */
+.h4--first_work {
+  color: #00b4d8; /* Блакитний акцентний колір */
+  font-size: 0.875rem; /* ~14px */
+  font-weight: 600;
+  letter-spacing: 0.05em; /* Розрядка літер */
+  margin-top: 0;
+  margin-bottom: 8px; /* Відступ до назви проєкту */
+  margin-left:20px;
+}
+
+/* Великий заголовок "Example Project" */
+.h3--first_work {
+  color: #e2e8f0; /* Світло-сірий колір літер */
+  font-size: 2rem; /* ~32px */
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 20px; /* Відступ до картки з описом */
+  margin-left:20px;
+}
+
+/* Картка з описом проєкту (твоя плашка) */
+.par--text_1_work {
+  background-color: #232936; /* Світліший сіро-синій тон */
+  border-radius: 12px; /* Закруглені кути */
+  padding: 24px; /* Внутрішні відступи для простору */
+  
+  color: #bfaecf; /* Лавандово-сірий колір тексту */
+  font-size: 1rem; /* ~16px */
+  line-height: 1.6; /* Комфортний міжрядковий інтервал */
+  
+  /* Ефект скляного напівпрозорого фону (за бажанням) */
+  background: rgba(35, 41, 54, 0.75);
+  backdrop-filter: blur(8px);
+  
+  /* М'яка тінь для об'єму */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); 
+  width:35%;
+}
+.works {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: center;
+}
+.bix {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto;
+  margin-bottom: 20px;
+}
+.par--text_1_work {
+  margin: 0 auto;
+}
+.div--box_skills_hard {
+  margin: 0 auto;
+}
+/*@media screen and (max-width: 742) {
+    .imagage {
+      margin: 0 auto;
+    }
+}*/
+
+@media ( min-width: 743px ) {
+    .imagage {
+      margin: 0px
+    }
+    .bix {
+      display: flex;
+      justify-content: space-around;
+      flex-direction: row;
+    }
+    .first_work--box {
+      display: flex;
+      justify-content: space-around;
+
+    }
+    .par--text_1_work {
+      width: 80%;
+    }
+    .bix {
+      display: flex;
+      justify-content: space-around;
+      flex-direction: row;
+    }
+    .second_work--box {
+      display: flex;
+      justify-content: space-around;
+
+    }
+    .par--text_2_work {
+      width: 80%;
+    }
+    .sigma {
+  margin-right: 20px;
+}
+}
+@media screen and ( min-width: 1279px ) {
+    .bix {
+      display: none;
+    }
+}
